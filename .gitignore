@@ -1,0 +1,27 @@
+node_modules/
+.node_modules.lock
+.output/
+.tanstack/
+.vercel/
+.grok/
+artifacts/
+attachments/
+screenshots/
+dist/
+AGENTS.md
+
+# Android build output and the copied web bundle
+android/.gradle/
+android/app/build/
+android/build/
+android/app/src/main/assets/
+android/local.properties
+
+*.apk
+*.exe
+*.AppImage
+*.log
+
+.env
+.env.*
+!.env.example

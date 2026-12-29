@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Rangbite">
+  <rect width="32" height="32" rx="7" fill="#1c1410"/>
+  <path fill="#e23b2b" d="M8 7.8c1.2 0 2.2 1 2.2 2.2v7.4c0 1.4 1.1 2.5 2.5 2.5H22.4a2.15 2.15 0 1 1 0 4.3H12.2A6.4 6.4 0 0 1 5.8 17.8V10c0-1.2 1-2.2 2.2-2.2z"/>
+  <circle cx="23.2" cy="9.4" r="2.35" fill="#e2a23a"/>
+  <circle cx="10.1" cy="10.2" r="1.35" fill="#f6edd9"/>
+</svg>
